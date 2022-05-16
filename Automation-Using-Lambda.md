@@ -1,4 +1,4 @@
-## Scenario-
+## Scenario
 
 User has Manual Excel files and
 User wants to see Business insights from these manual files in PowerBI/QuickSight.
